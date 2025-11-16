@@ -1,0 +1,24 @@
+# Archivos compilados
+/build/
+/dist/
+/nbdist/
+
+# Archivos de NetBeans
+/nbproject/private/
+/nbproject/build-impl.xml
+/nbproject/genfiles.xml
+nb-configuration.xml
+
+# Archivos del usuario de NetBeans
+/nbproject/private/config.properties
+/nbproject/private/configs.properties
+/nbproject/private/private.properties
+/nbproject/private/private.xml
+/nbproject/project.properties
+/nbproject/project.xml
+build.properties
+
+# Archivos misceláneos
+.DS_Store
+*.swp
+*~
