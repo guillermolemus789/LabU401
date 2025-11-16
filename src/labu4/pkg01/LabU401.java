@@ -36,7 +36,7 @@ public class LabU401 {
             System.out.println("7. Comparacion con nueva senial");
             System.out.println("0. Salir");
             System.out.println("-----------------------------------");
-            System.out.println("Ingrese el numero de la opcion deseada");
+            System.out.println("Ingrese el numero de la opcion deseada: ");
             
             opcion = sc.nextInt();
             
